@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { motion } from "motion/react";
-import "./App.css";
+import "./app.css";
 
 const skills = [
   "HTML5",
