@@ -45,6 +45,7 @@ Leave a value as an empty string if you do not have that link yet. Do not add ma
 - Colors, spacing, responsive styles: `src/styles.css`
 - Page title and SEO description: `index.html`
 
+Testing GitHub Actions PR workflow.
 ## Notes
 
 - No backend or database is required.
