@@ -45,10 +45,13 @@ Leave a value as an empty string if you do not have that link yet. Do not add ma
 - Colors, spacing, responsive styles: `src/styles.css`
 - Page title and SEO description: `index.html`
 
-Testing GitHub Actions PR workflow.
+
 ## Notes
 
 - No backend or database is required.
 - The contact section uses normal `mailto:`, `tel:`, and LinkedIn links; it does not pretend to submit a form.
 - Google Fonts is loaded from an external stylesheet for Manrope and DM Mono. If you want a fully offline site, remove the `@import` line from `src/styles.css`; fallback fonts are included.
 - Project descriptions are intentionally conservative. Update them to match the features actually completed before sharing the portfolio with recruiters.
+
+
+Testing GitHub Actions PR workflow.
